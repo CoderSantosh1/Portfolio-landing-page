@@ -26,8 +26,7 @@ export default function About() {
           </motion.div>
           <motion.div
             className="absolute top-8 right-4 grid h-28 w-28 place-items-center rounded-full bg-accent text-center font-display text-xs font-bold uppercase leading-tight text-ink"
-            animate={{ rotate: 360 }}
-            transition={{ repeat: Infinity, duration: 14, ease: "linear" }}
+           
           >
             ✦ {data.badge.top}<br />{data.badge.bottom} ✦
           </motion.div>

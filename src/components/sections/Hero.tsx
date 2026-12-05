@@ -84,10 +84,6 @@ export default function Hero() {
           <motion.p {...rise(0.6)} className="mt-6 max-w-lg text-lg leading-relaxed text-ink/70">
             {data.description}
           </motion.p>
-
-       
-
-          
         </div>
 
         {/* ---------- photo collage ---------- */}
