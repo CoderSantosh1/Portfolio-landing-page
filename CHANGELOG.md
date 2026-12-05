@@ -2,6 +2,26 @@
 
 All notable changes to this portfolio landing page.
 
+## [0.8.0] — 2026-12-05
+
+### Changed
+- **New portfolio-style hero banner** (`src/components/sections/Hero.tsx`), replacing the full-screen landscape slideshow with the giant name. It is now a light, two-column layout.
+  - **Left side:**
+    - a pulsing "Available for bookings" badge
+    - the headline "Capturing stories in **light.**", with an animated hand-drawn underline
+    - a short description
+    - two buttons: **View portfolio** (goes to Selected Work) and **Book a session** (goes to Contact)
+    - client avatars with a 5.0 ★ rating
+  - **Right side**, a photo collage:
+    - a large rounded frame that cycles through Portraits, Weddings, Landscapes and Architecture, with a caption and clickable dots
+    - two tilted photos that float with scroll parallax
+    - a "900+ shoots in 38 countries" card
+    - a spinning round coral badge that scrolls to About Us
+  - Everything animates in on page load. On phones, the text comes first and the collage below it.
+- The header text, logo, menu icon and "Book now" button are now always dark, since the hero is light.
+- The menu's **Gallery** link now goes to the Selected Work section, because the Gallery section is commented out in `page.tsx`.
+- All hero text and images are in `Hero` in `src/data/aria.json` (type `HeroData`).
+
 ## [0.7.1] — 2026-12-05
 
 ### Changed

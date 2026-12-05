@@ -46,15 +46,31 @@
       "Hero": {
         "variants": {
           "AriaHero1": {
-            "eyebrow": "Photographer · Zürich",
-            "titleLines": ["Aria", "Monroe"],
-            "intervalMs": 5000,
+            "badge": "Available for bookings · 2027",
+            "eyebrow": "Aria Monroe · Photographer · Zürich",
+            "titlePrefix": "Capturing stories in",
+            "titleHighlight": "light.",
+            "description": "Portraits, weddings and brand stories, photographed naturally and edited by hand.",
+            "primaryCta": { "label": "View portfolio", "href": "#work" },
+            "secondaryCta": { "label": "Book a session", "href": "#contact" },
+            "rating": {
+              "score": "5.0",
+              "label": "from 120+ happy clients",
+              "avatars": ["/images/portrait-7.jpg", "/images/portrait-4.jpg", "/images/portrait-6.jpg"]
+            },
+            "intervalMs": 4500,
             "slides": [
-              { "id": "1", "src": "/images/hero-1.jpg", "alt": "" },
-              { "id": "2", "src": "/images/banner-2.jpg", "alt": "" },
-              { "id": "3", "src": "/images/hero-3.jpg", "alt": "" },
-              { "id": "4", "src": "/images/banner-1.jpg", "alt": "" }
+              { "id": "1", "src": "/images/portrait-2.jpg", "alt": "Portrait session", "caption": "Portraits" },
+              { "id": "2", "src": "/images/gallery-1.jpg", "alt": "Bride holding a bouquet", "caption": "Weddings" },
+              { "id": "3", "src": "/images/landscape-2.jpg", "alt": "Mountain landscape", "caption": "Landscapes" },
+              { "id": "4", "src": "/images/arch-3.jpg", "alt": "Modern architecture", "caption": "Architecture" }
             ],
+            "floating": [
+              { "id": "1", "src": "/images/gallery-5.jpg", "alt": "Couple holding hands at sunset" },
+              { "id": "2", "src": "/images/nature-3.jpg", "alt": "Nature detail" }
+            ],
+            "stat": { "value": "900+", "label": "shoots in 38 countries" },
+            "circleText": "Photography • Since 2014 • ",
             "scroll": { "label": "Scroll down", "href": "#about" }
           }
         }

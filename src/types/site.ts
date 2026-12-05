@@ -55,10 +55,22 @@ export interface HeaderData {
 }
 
 export interface HeroData {
+  badge: string;
   eyebrow: string;
-  titleLines: string[];
+  titlePrefix: string;
+  titleHighlight: string;
+  description: string;
+  primaryCta: Link;
+  secondaryCta: Link;
+  rating: { score: string; label: string; avatars: string[] };
   intervalMs: number;
-  slides: (ImageItem & { id: string })[];
+  /** Photos that change in the large frame */
+  slides: (ImageItem & { id: string; caption: string })[];
+  /** Two small tilted photos around the large frame */
+  floating: (ImageItem & { id: string })[];
+  stat: { value: string; label: string };
+  /** Text that spins around the round badge */
+  circleText: string;
   scroll: Link;
 }
 

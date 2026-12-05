@@ -47,7 +47,7 @@ export default function Nav() {
         className={`fixed inset-x-0 top-0 z-50 transition-colors duration-500 ${dark ? "bg-paper/85 shadow-sm backdrop-blur-md" : "bg-transparent"}`}
       >
         <div className="flex items-center justify-between px-6 py-4 sm:px-10">
-          <Logo className={`relative z-50 transition-colors duration-500 ${dark ? "text-ink" : "text-white"}`} />
+          <Logo className={`relative z-50 transition-colors duration-500 text-ink`} />
 
           <nav aria-label="Main menu" className="hidden items-center gap-8 lg:flex xl:gap-10">
             {navLinks.map((l) => {
@@ -58,7 +58,7 @@ export default function Nav() {
                   href={l.href}
                   aria-current={isActive ? "true" : undefined}
                   className={`group relative py-1 text-xs uppercase tracking-[0.25em] transition-colors ${
-                    isActive ? "text-accent" : solid ? "text-ink/70 hover:text-ink" : "text-white/80 hover:text-white"
+                    isActive ? "text-accent" : "text-ink/70 hover:text-ink"
                   }`}
                 >
                   {l.label}
@@ -72,14 +72,14 @@ export default function Nav() {
             <a
               href={cta.href}
               className={`hidden rounded-full px-5 py-2.5 text-xs font-semibold uppercase tracking-[0.2em] transition sm:inline-block ${
-                dark ? "bg-ink text-white hover:bg-accent" : "bg-white text-ink hover:bg-accent hover:text-white"
+                "bg-ink text-white hover:bg-accent"
               }`}
             >
               {cta.label}
             </a>
             <button aria-label="Menu" aria-expanded={open} onClick={() => setOpen(!open)} className="relative z-50 flex h-10 w-10 flex-col items-center justify-center gap-1.5 lg:hidden">
-              <motion.span animate={open ? { rotate: 45, y: 4 } : { rotate: 0, y: 0 }} className={`h-0.5 w-7 ${dark ? "bg-ink" : "bg-white"}`} />
-              <motion.span animate={open ? { rotate: -45, y: -4 } : { rotate: 0, y: 0 }} className={`h-0.5 w-7 ${dark ? "bg-ink" : "bg-white"}`} />
+              <motion.span animate={open ? { rotate: 45, y: 4 } : { rotate: 0, y: 0 }} className={`h-0.5 w-7 bg-ink`} />
+              <motion.span animate={open ? { rotate: -45, y: -4 } : { rotate: 0, y: 0 }} className={`h-0.5 w-7 bg-ink`} />
             </button>
           </div>
         </div>

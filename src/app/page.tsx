@@ -1,5 +1,4 @@
-// One-page portfolio. Each section is its own component in src/components/sections.
-// Order follows the menu: Home → About Us → Services → Gallery → Testimonials (then Contact).
+
 import ScrollProgress from "@/components/layout/ScrollProgress";
 import Nav from "@/components/layout/Nav";
 import Footer from "@/components/layout/Footer";
@@ -21,10 +20,7 @@ export default function Home() {
         <Marquee />
         <About />
         <Services />
-        {/* <Gallery /> */}
         <Work />
-        {/* <Journeys />
-        <Banner data={site.banners.quietPlaces} /> */}
         <Testimonials />    
         <Contact />
       </main>
