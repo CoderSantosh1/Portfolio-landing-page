@@ -70,6 +70,8 @@ export interface AboutData {
   titlePrefix: string;
   titleHighlight: string;
   description: string;
+  paragraphs: string[];
+  cta: Link;
   mainImage: ImageItem;
   secondImage: ImageItem;
   badge: { top: string; bottom: string };

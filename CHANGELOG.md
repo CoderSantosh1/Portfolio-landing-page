@@ -2,6 +2,16 @@
 
 All notable changes to this portfolio landing page.
 
+## [0.7.1] — 2026-12-05
+
+### Changed
+- **About Us text is easier to read.** The heading and counters used the wide extra-bold display font, which looked squashed, and "900+" was cut off on desktop. They now use the normal font:
+  - Heading: "Hi, I'm Aria." in normal case.
+  - Counters: bold numbers with normal-case labels ("Years", "Countries", "Shoots") in a darker colour.
+
+### Added
+- About Us now has a short description (two paragraphs) and a "Book a session" button that goes to Contact. The text is in `paragraphs` and `cta` under `AboutSection` in `src/data/aria.json`.
+
 ## [0.7.0] — 2026-12-05
 
 ### Added

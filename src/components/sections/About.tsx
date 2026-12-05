@@ -34,21 +34,30 @@ export default function About() {
         </div>
 
         <div>
-          <h2 className="font-display text-[clamp(2.25rem,7.5vw,6.5rem)] font-extrabold uppercase leading-[0.9]">
+          <h2 className="text-[clamp(2.5rem,6vw,4.5rem)] leading-[1.05] font-bold tracking-tight">
             <SplitText text={data.titlePrefix} />
-            <br />
             <span className="text-accent"><SplitText text={data.titleHighlight} delay={0.2} /></span>
           </h2>
           <Reveal delay={0.3}>
-            <p className="mt-8 max-w-md text-lg text-ink/60">{data.description}</p>
+            <p className="mt-6 max-w-xl text-xl font-medium text-ink">{data.description}</p>
+            {data.paragraphs.map((p) => (
+              <p key={p} className="mt-4 max-w-xl text-base leading-relaxed text-ink/70">{p}</p>
+            ))}
+            <a
+              href={data.cta.href}
+              className="group mt-8 inline-flex items-center gap-3 rounded-full bg-ink px-6 py-3 text-sm font-semibold text-white transition hover:bg-accent"
+            >
+              {data.cta.label}
+              <span className="transition group-hover:translate-x-1">→</span>
+            </a>
           </Reveal>
-          <div className="mt-12 grid grid-cols-3 gap-6 border-t border-ink/10 pt-8">
+          <div className="mt-10 grid grid-cols-3 gap-4 border-t border-ink/10 pt-8 sm:gap-6">
             {data.stats.map((s) => (
               <div key={s.id}>
-                <p className="font-display text-5xl font-extrabold">
+                <p className="text-4xl font-bold tracking-tight sm:text-5xl">
                   <Counter to={s.value} suffix={s.suffix} />
                 </p>
-                <p className="mt-1 text-xs uppercase tracking-[0.25em] text-ink/50">{s.label}</p>
+                <p className="mt-1 text-sm text-ink/70">{s.label}</p>
               </div>
             ))}
           </div>

@@ -36,7 +36,7 @@
               { "id": "home", "label": "Home", "href": "#home" },
               { "id": "about", "label": "About Us", "href": "#about" },
               { "id": "services", "label": "Services", "href": "#services" },
-              { "id": "gallery", "label": "Gallery", "href": "#gallery" },
+              { "id": "work", "label": "Gallery", "href": "#work" },
               { "id": "testimonials", "label": "Testimonials", "href": "#testimonials" }
             ],
             "cta": { "label": "Book now", "href": "#contact" }
@@ -72,6 +72,11 @@
             "titlePrefix": "Hi, I'm",
             "titleHighlight": "Aria.",
             "description": "I chase light, people and quiet places.",
+            "paragraphs": [
+              "I'm a photographer based in Zürich. For more than 12 years I've photographed portraits, weddings, brands and landscapes in 38 countries.",
+              "I keep every shoot relaxed and natural, so you can be yourself while I find the light. Each photo is edited by hand and delivered in a private online gallery within a week."
+            ],
+            "cta": { "label": "Book a session", "href": "#contact" },
             "mainImage": { "src": "/images/about.jpg", "alt": "Aria Monroe" },
             "secondImage": { "src": "/images/gear-1.jpg", "alt": "Camera" },
             "badge": { "top": "Since", "bottom": "2014" },
