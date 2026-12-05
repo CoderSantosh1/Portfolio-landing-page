@@ -61,14 +61,7 @@ export default function Hero() {
         </h1>
       </motion.div>
 
-      {/* slide counter */}
-      <div className="absolute bottom-8 left-6 z-10 flex items-center gap-3 font-display text-sm text-white sm:left-10">
-        <span>0{index + 1}</span>
-        <span className="relative h-px w-16 bg-white/30">
-          <motion.span key={index} className="absolute inset-y-0 left-0 bg-white" initial={{ width: 0 }} animate={{ width: "100%" }} transition={{ duration: 5, ease: "linear" }} />
-        </span>
-        <span className="text-white/50">0{heroSlides.length}</span>
-      </div>
+      
       <motion.a
         href="#about"
         aria-label="Scroll down"
