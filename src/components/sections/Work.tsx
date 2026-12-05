@@ -20,7 +20,7 @@ export default function Work() {
   return (
     <section id="work" className="px-4 py-24 sm:px-8">
       <div className="mb-12 flex flex-wrap items-end justify-between gap-6 px-2">
-        <h2 className="font-display text-[85px] font-extrabold uppercase">
+        <h2 className="font-display text-[78px] font-extrabold uppercase">
           <SplitText text={data.title} />
         </h2>
         <div className="flex flex-wrap gap-2">
