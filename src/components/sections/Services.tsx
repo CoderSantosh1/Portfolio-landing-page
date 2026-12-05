@@ -17,7 +17,6 @@ export default function Services() {
           <motion.a key={s.title} href="#contact" variants={staggerItem} className="group relative block h-[70vh] text-white min-h-[420px] overflow-hidden rounded-2xl">
             <Image src={s.src} alt={s.title} fill sizes="(min-width:768px) 33vw, 100vw" className="object-cover grayscale transition duration-1000 group-hover:scale-110 group-hover:grayscale-0" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
-            <span className="absolute top-6 left-6 font-display text-sm text-white/60">0{i + 1}</span>
             <div className="absolute inset-x-6 bottom-6">
               <h3 className="font-display text-[clamp(1.5rem,2.4vw,2.5rem)] font-extrabold uppercase leading-none">{s.title}</h3>
               <div className="mt-4 flex items-center justify-between overflow-hidden">

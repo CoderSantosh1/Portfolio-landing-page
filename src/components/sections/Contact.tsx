@@ -21,9 +21,9 @@ export default function Contact() {
       <div className="absolute inset-0 bg-paper/85" />
       <div className="relative grid gap-14 px-6 py-32 sm:px-10 lg:grid-cols-2 lg:items-end">
         <div>
-          <h2 className="font-display text-[clamp(2.25rem,7.5vw,6.5rem)] font-extrabold uppercase leading-[0.9]">
+          <h2 className="font-display text-[68px] font-extrabold uppercase leading-[0.9]">
             <SplitText text="Let's work" />
-            <br />
+           
             <span className="text-accent"><SplitText text="together" delay={0.2} /></span>
           </h2>
           <Reveal delay={0.3}>

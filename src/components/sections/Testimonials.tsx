@@ -38,14 +38,12 @@ export default function Testimonials() {
   };
 
   return (
-    <section id="testimonials" className="px-6 py-24 sm:px-10" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
+    <section id="testimonials" className="px-6 py-14 sm:px-10" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
       <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
-        <h2 className="font-display text-[clamp(2.25rem,7vw,6rem)] font-extrabold uppercase leading-[0.9]">
+        <h2 className="font-display text-[68px] font-bold uppercase leading-[0.9]">
           <SplitText text="Kind" /> <span className="text-accent"><SplitText text="words" delay={0.15} /></span>
         </h2>
-        <p className="flex items-center gap-2 text-xs uppercase tracking-[0.3em] text-ink/50">
-          <span className="text-accent">★★★★★</span> 5.0 from 120+ clients
-        </p>
+        
       </div>
 
       <div className="grid items-center gap-10 lg:grid-cols-[5fr_7fr] lg:gap-16">
@@ -112,9 +110,7 @@ export default function Testimonials() {
             </div>
 
             <div className="flex items-center gap-4">
-              <span className="font-display text-sm font-bold">
-                {String(index + 1).padStart(2, "0")} <span className="text-ink/40">/ {String(testimonials.length).padStart(2, "0")}</span>
-              </span>
+              
               <button aria-label="Previous review" onClick={() => go(-1)} className="grid h-12 w-12 place-items-center rounded-full border border-ink/15 transition hover:border-accent hover:bg-accent hover:text-white">
                 <Icon name="left" />
               </button>

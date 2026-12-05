@@ -25,7 +25,7 @@ export default function Journeys() {
               <Image src={s.src} alt={s.title} fill sizes="(min-width:768px) 38vw, 75vw" className="object-cover transition duration-1000 group-hover:scale-110" />
               <figcaption className="absolute text-white inset-x-0 bottom-0 flex items-end justify-between bg-gradient-to-t from-ink/80 to-transparent p-6">
                 <span className="font-display text-3xl font-extrabold uppercase">{s.title}</span>
-                <span className="text-sm text-white/60">0{i + 1}</span>
+               
               </figcaption>
             </figure>
           ))}

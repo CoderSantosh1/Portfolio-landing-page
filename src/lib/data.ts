@@ -5,7 +5,7 @@ export const profile = {
   name: "Aria Monroe",
   short: "ARIA.",
   role: "Photographer",
-  email: "hello@example.com",
+  email: "info@gmail.com",
   phone: "+1 000 000 0000",
   city: "Zürich",
 };

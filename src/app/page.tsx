@@ -28,8 +28,8 @@ export default function Home() {
 
         {/* 2. About Us */}
         <About />
-        <WhyUs />
-        <Banner src="/images/banner-1.jpg" line="Chasing" accent="light" />
+      
+       
 
         {/* 3. Services */}
         <Services />
@@ -43,8 +43,7 @@ export default function Home() {
         {/* 5. Testimonials */}
         <Testimonials />
 
-        {/* Contact */}
-        <Tiles />
+        
         <Contact />
       </main>
       <Footer />
