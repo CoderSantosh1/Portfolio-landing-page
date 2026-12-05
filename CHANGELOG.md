@@ -1,0 +1,82 @@
+# Changelog
+
+All notable changes to this portfolio landing page.
+
+## [0.5.0] — 2026-12-05
+
+### Added
+- **Testimonials section** (`#testimonials`, `src/components/sections/Testimonials.tsx`): large client photo and quote that change together, with ★ rating, name and session type. It autoplays every 6 s (pauses on hover), has Previous/Next buttons, clickable client avatars, a `03 / 05` counter, a progress bar, and swipe on the photo. The 5 reviews are placeholders in `src/lib/data.ts` (`testimonials`); replace them with real ones.
+- **Active menu highlight:** the link of the section on screen turns coral and is underlined.
+- **"Book now" button** in the header (and the mobile menu) that goes to the Contact section, since Contact is no longer a menu link.
+
+### Changed
+- **Menu is now: Home · About Us · Services · Gallery · Testimonials** (desktop, mobile menu and the footer menu).
+- **Sections reordered to follow the menu:**
+  1. Home: Hero, category strip
+  2. About Us: About, Why Choose Me, "Chasing light" banner
+  3. Services: Services
+  4. Gallery: Gallery grid, Selected Work, Journeys, "Quiet places" banner
+  5. Testimonials: Testimonials
+  6. Then the photo tiles, Contact and Footer
+- Hero "scroll down" arrow now goes to About Us.
+- Mobile menu items are numbered (01 to 05) and sized so "TESTIMONIALS" fits on a 375px phone.
+
+### Fixed
+- Mobile: "@ARIA.SHOOTS" overlapped the "Follow" link; the link now wraps below.
+
+## [0.4.1] — 2026-12-05
+
+### Changed
+- **Every section is now its own component file.** The old `Sections.tsx` (8 sections in one file) was split and removed.
+- Components are grouped into folders:
+  - `src/components/sections/`: `Hero`, `Marquee`, `Work`, `Banner`, `Journeys`, `About`, `Services`, `Gallery`, `WhyUs`, `Tiles`, `Contact`
+  - `src/components/layout/`: `Nav`, `Footer`, `ScrollProgress` (new; the top progress bar moved out of the page)
+  - `src/components/ui/`: `Lightbox`, `Icon`, `Motion` (shared building blocks)
+- `src/app/page.tsx` only lists the sections in order and is now a server component (no `"use client"`). `Marquee` is also a server component.
+
+## [0.4.0] — 2026-12-05
+
+### Added
+- **Gallery section** (`#gallery`, `src/components/Gallery.tsx`) — 12-photo bento grid (4 columns on desktop, 2 on mobile, no empty cells) with captions and hover zoom.
+- **Gallery** and **Why Us** links in the top menu (desktop + mobile).
+- **Shared lightbox** (`src/components/Lightbox.tsx`) used by Work, Gallery and the photo-tile grid:
+  - Previous / Next arrow buttons (loops from last to first and back)
+  - Close (X) button
+  - Keyboard: `←` `→` to move, `Esc` to close
+  - Swipe left/right on touch screens
+  - Image counter (e.g. `03 / 12`), caption, clickable thumbnail strip
+  - Page scroll is locked while the viewer is open
+- **Why Choose Me section** (`#why-us`, `src/components/WhyUs.tsx`) — parallax photo, animated "5.0 ★ / 120+ clients" badge, six reason cards with icons.
+- **Footer** (`src/components/Footer.tsx`) — brand + social icons, menu links, services, contact details, newsletter field, large outlined name, "Back to top" button.
+- **Icon set** (`src/components/Icon.tsx`) — inline SVG icons, no extra package.
+- 13 new photos in `public/images/` (`gallery-1.jpg` … `gallery-12.jpg`, `why-1.jpg`), from Unsplash.
+
+### Changed
+- Photo tiles (`@aria.shoots`) now open in the lightbox.
+- The old one-line footer inside the Contact section was replaced by the new Footer.
+- Desktop menu now appears from 1024px up (`lg`); below that the hamburger menu is used, since there are 6 links.
+- Hero image uses `preload` instead of the `priority` prop, which is deprecated in Next.js 16.
+
+### Fixed
+- Work gallery: with a filter on (e.g. Portraits), the lightbox moved through all 16 photos instead of only the filtered ones.
+- Mobile: the `@ARIA.SHOOTS` heading made the page 438px wide on a 375px phone, which hid the menu button and cut off the hero name. The page now fits exactly, with an `overflow-x: clip` guard on `html`.
+- Mobile menu words (GALLERY, SERVICES, CONTACT) were cut off; they now scale to the screen.
+- Hero name is a little smaller on phones so "MONROE" fits.
+- Contact "Send" button text was dark on the coral button; it is now white.
+
+### Checked
+- `tsc --noEmit` and `eslint` pass with no errors.
+- In the browser at 375px (mobile), 768px (tablet) and desktop: no sideways scrolling; Gallery, Why Choose Me and Footer layouts look right.
+- Lightbox tested: open, Next, Previous, wrap-around, arrow keys, thumbnail click, swipe (both directions), X button, Esc, scroll lock released after closing.
+
+## [0.3.0] — 2026-12-02
+### Changed
+- Switched the whole site to a light theme (off-white background, dark text, coral accent).
+
+## [0.2.0] — 2026-12-02
+### Changed
+- Redesign: image-first layout, top navigation, much less text, bigger banners (marquee, masonry work grid, parallax banners, horizontal-scroll "Journeys", service image cards, photo tiles).
+
+## [0.1.0] — 2026-12-02
+### Added
+- First one-page portfolio built with Next.js, Tailwind CSS and Framer Motion; all images stored locally in `public/images/`.

@@ -30,7 +30,7 @@ export default function Hero() {
             exit={{ opacity: 0 }}
             transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
           >
-            <Image src={heroSlides[index]} alt="" fill priority sizes="100vw" className="object-cover" />
+            <Image src={heroSlides[index]} alt="" fill preload={index === 0} sizes="100vw" className="object-cover" />
           </motion.div>
         </AnimatePresence>
       </motion.div>
@@ -45,7 +45,7 @@ export default function Hero() {
         >
           {profile.role} · {profile.city}
         </motion.p>
-        <h1 className="font-display text-[15vw] leading-[0.85] font-extrabold tracking-tighter text-white uppercase md:text-[11vw]">
+        <h1 className="font-display text-[13vw] leading-[0.85] font-extrabold tracking-tighter text-white uppercase md:text-[11vw]">
           {profile.name.split(" ").map((w, i) => (
             <span key={w} className="block overflow-hidden">
               <motion.span
@@ -70,7 +70,7 @@ export default function Hero() {
         <span className="text-white/50">0{heroSlides.length}</span>
       </div>
       <motion.a
-        href="#work"
+        href="#about"
         aria-label="Scroll down"
         className="absolute right-6 bottom-6 z-10 grid h-14 w-14 place-items-center rounded-full border border-white/40 text-white sm:right-10"
         animate={{ y: [0, 8, 0] }}
