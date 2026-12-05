@@ -40,8 +40,16 @@ export interface BrandData {
   siteDescription: string;
 }
 
+export interface LogoData extends Link {
+  /** Full logo file (mark + name) */
+  src: string;
+  /** Mark only, used for small spaces */
+  markSrc: string;
+  alt: string;
+}
+
 export interface HeaderData {
-  logo: Link;
+  logo: LogoData;
   navItems: NavItem[];
   cta: Link;
 }

@@ -25,7 +25,13 @@
       "Header": {
         "variants": {
           "AriaHeader1": {
-            "logo": { "label": "ARIA.", "href": "#home" },
+            "logo": {
+              "label": "ARIA",
+              "href": "#home",
+              "src": "/images/logo.svg",
+              "markSrc": "/images/logo-mark.svg",
+              "alt": "Aria Monroe Photography — home"
+            },
             "navItems": [
               { "id": "home", "label": "Home", "href": "#home" },
               { "id": "about", "label": "About Us", "href": "#about" },

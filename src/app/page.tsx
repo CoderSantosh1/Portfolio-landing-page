@@ -25,10 +25,10 @@ export default function Home() {
         <Marquee />
         <About />
         <Services />
-        <Gallery />
+        {/* <Gallery /> */}
         <Work />
-        <Journeys />
-        <Banner data={site.banners.quietPlaces} />
+        {/* <Journeys />
+        <Banner data={site.banners.quietPlaces} /> */}
         <Testimonials />    
         <Contact />
       </main>

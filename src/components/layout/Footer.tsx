@@ -3,11 +3,12 @@
 import { motion } from "framer-motion";
 import { useState, type FormEvent } from "react";
 import Icon from "@/components/ui/Icon";
+import Logo from "@/components/ui/Logo";
 import { site } from "@/data";
 
 const data = site.footer;
 const { email, phone } = site.brand;
-const { logo, navItems } = site.header;
+const { navItems } = site.header;
 
 export default function Footer() {
   const [joined, setJoined] = useState(false);
@@ -22,7 +23,7 @@ export default function Footer() {
       <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-[1.4fr_1fr_1fr_1.4fr]">
         {/* brand */}
         <div>
-          <a href={logo.href} className="font-display text-3xl font-extrabold">{logo.label}</a>
+          <Logo size={46} className="text-ink" />
           <p className="mt-4 max-w-xs text-sm text-ink/60">{data.tagline}</p>
           <div className="mt-6 flex gap-3">
             {data.socials.map((s) => (

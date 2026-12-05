@@ -2,6 +2,17 @@
 
 All notable changes to this portfolio landing page.
 
+## [0.7.0] — 2026-12-05
+
+### Added
+- **Logo** in place of the plain "ARIA." text in the menu and the footer (`src/components/ui/Logo.tsx`).
+  - The mark is a lens ring around an "A", with a coral dot as the lens, next to the "ARIA." wordmark.
+  - It is white over the hero photo and dark on the light header.
+  - It spins in when the page loads. On hover, the ring turns and the dot grows.
+- Logo files in `public/images/`: `logo.svg` (mark + name) and `logo-mark.svg` (mark only).
+- Browser-tab icon `src/app/icon.svg` with the same mark.
+- `logo` in `src/data/aria.json` now has `label`, `href`, `src`, `markSrc` and `alt` (type `LogoData`).
+
 ## [0.6.0] — 2026-12-05
 
 ### Changed

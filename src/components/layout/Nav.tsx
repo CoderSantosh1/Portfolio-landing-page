@@ -2,9 +2,10 @@
 
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from "framer-motion";
 import { useEffect, useState } from "react";
+import Logo from "@/components/ui/Logo";
 import { site } from "@/data";
 
-const { logo, navItems: navLinks, cta } = site.header;
+const { navItems: navLinks, cta } = site.header;
 
 /* Highlights the menu link of the section currently on screen */
 function useActiveSection() {
@@ -46,9 +47,7 @@ export default function Nav() {
         className={`fixed inset-x-0 top-0 z-50 transition-colors duration-500 ${dark ? "bg-paper/85 shadow-sm backdrop-blur-md" : "bg-transparent"}`}
       >
         <div className="flex items-center justify-between px-6 py-4 sm:px-10">
-          <a href={logo.href} className={`font-display text-2xl font-extrabold tracking-tight transition-colors ${dark ? "text-ink" : "text-white"}`}>
-            {logo.label}
-          </a>
+          <Logo className={`relative z-50 transition-colors duration-500 ${dark ? "text-ink" : "text-white"}`} />
 
           <nav aria-label="Main menu" className="hidden items-center gap-8 lg:flex xl:gap-10">
             {navLinks.map((l) => {
