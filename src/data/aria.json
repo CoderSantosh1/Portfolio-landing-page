@@ -1,0 +1,263 @@
+{
+  "AriaPhotography": {
+    "templateComponents": ["template-1"],
+    "sections": {
+      "Brand": {
+        "variants": {
+          "AriaBrand1": {
+            "name": "Aria Monroe",
+            "short": "ARIA.",
+            "role": "Photographer",
+            "city": "Zürich",
+            "email": {
+              "label": "info@gmail.com",
+              "href": "mailto:info@gmail.com"
+            },
+            "phone": {
+              "label": "+1 000 000 0000",
+              "href": "tel:+10000000000"
+            },
+            "siteTitle": "Aria Monroe — Photographer",
+            "siteDescription": "Portrait, landscape and architecture photography."
+          }
+        }
+      },
+      "Header": {
+        "variants": {
+          "AriaHeader1": {
+            "logo": { "label": "ARIA.", "href": "#home" },
+            "navItems": [
+              { "id": "home", "label": "Home", "href": "#home" },
+              { "id": "about", "label": "About Us", "href": "#about" },
+              { "id": "services", "label": "Services", "href": "#services" },
+              { "id": "gallery", "label": "Gallery", "href": "#gallery" },
+              { "id": "testimonials", "label": "Testimonials", "href": "#testimonials" }
+            ],
+            "cta": { "label": "Book now", "href": "#contact" }
+          }
+        }
+      },
+      "Hero": {
+        "variants": {
+          "AriaHero1": {
+            "eyebrow": "Photographer · Zürich",
+            "titleLines": ["Aria", "Monroe"],
+            "intervalMs": 5000,
+            "slides": [
+              { "id": "1", "src": "/images/hero-1.jpg", "alt": "" },
+              { "id": "2", "src": "/images/banner-2.jpg", "alt": "" },
+              { "id": "3", "src": "/images/hero-3.jpg", "alt": "" },
+              { "id": "4", "src": "/images/banner-1.jpg", "alt": "" }
+            ],
+            "scroll": { "label": "Scroll down", "href": "#about" }
+          }
+        }
+      },
+      "Marquee": {
+        "variants": {
+          "AriaMarquee1": {
+            "items": ["Portraits", "Landscapes", "Architecture", "Nature", "Editorial", "Travel"]
+          }
+        }
+      },
+      "AboutSection": {
+        "variants": {
+          "AriaAbout1": {
+            "titlePrefix": "Hi, I'm",
+            "titleHighlight": "Aria.",
+            "description": "I chase light, people and quiet places.",
+            "mainImage": { "src": "/images/about.jpg", "alt": "Aria Monroe" },
+            "secondImage": { "src": "/images/gear-1.jpg", "alt": "Camera" },
+            "badge": { "top": "Since", "bottom": "2014" },
+            "stats": [
+              { "id": "1", "value": 12, "suffix": "+", "label": "Years" },
+              { "id": "2", "value": 38, "suffix": "", "label": "Countries" },
+              { "id": "3", "value": 900, "suffix": "+", "label": "Shoots" }
+            ]
+          }
+        }
+      },
+      "WhyUs": {
+        "variants": {
+          "AriaWhyUs1": {
+            "titlePrefix": "Why",
+            "titleHighlight": "choose me",
+            "image": { "src": "/images/why-1.jpg", "alt": "Photographer at work" },
+            "rating": { "score": "5.0", "clients": 120, "suffix": "+", "label": "happy clients" },
+            "reasons": [
+              { "id": "1", "icon": "spark", "title": "Natural direction", "text": "No stiff poses — just you." },
+              { "id": "2", "icon": "bolt", "title": "7-day delivery", "text": "Edited gallery in a week." },
+              { "id": "3", "icon": "brush", "title": "Hand-edited", "text": "Every frame retouched by me." },
+              { "id": "4", "icon": "print", "title": "Print-ready", "text": "Full-res files, any size." },
+              { "id": "5", "icon": "globe", "title": "Travel anywhere", "text": "Local or destination shoots." },
+              { "id": "6", "icon": "lock", "title": "Private gallery", "text": "Secure online sharing." }
+            ]
+          }
+        }
+      },
+      "Services": {
+        "variants": {
+          "AriaServices1": {
+            "title": "Services",
+            "ctaHref": "#contact",
+            "items": [
+              { "id": "1", "title": "Portraits", "price": "CHF 450", "image": { "src": "/images/portrait-1.jpg", "alt": "Portraits" } },
+              { "id": "2", "title": "Editorial & Brand", "price": "CHF 1,200", "image": { "src": "/images/arch-2.jpg", "alt": "Editorial & Brand" } },
+              { "id": "3", "title": "Fine Art Prints", "price": "from CHF 180", "image": { "src": "/images/landscape-1.jpg", "alt": "Fine Art Prints" } }
+            ]
+          }
+        }
+      },
+      "Gallery": {
+        "variants": {
+          "AriaGallery1": {
+            "titlePrefix": "The",
+            "titleHighlight": "Gallery",
+            "hint": "frames · tap to view",
+            "photos": [
+              { "id": "1", "src": "/images/gallery-1.jpg", "alt": "Bride holding a bouquet", "caption": "Weddings" },
+              { "id": "2", "src": "/images/gallery-2.jpg", "alt": "Couple celebrating with balloons", "caption": "Celebrations" },
+              { "id": "3", "src": "/images/gallery-3.jpg", "alt": "Couple holding hands, wedding ring", "caption": "Couples" },
+              { "id": "4", "src": "/images/gallery-4.jpg", "alt": "Wedding gazebo in a garden", "caption": "Venues" },
+              { "id": "5", "src": "/images/gallery-5.jpg", "alt": "Couple holding hands at sunset", "caption": "Moments" },
+              { "id": "6", "src": "/images/gallery-6.jpg", "alt": "Wedding rings on a bouquet", "caption": "Details" },
+              { "id": "7", "src": "/images/gallery-7.jpg", "alt": "Beach at sunset", "caption": "Travel" },
+              { "id": "8", "src": "/images/gallery-8.jpg", "alt": "Aerial view of ocean waves", "caption": "Seascapes" },
+              { "id": "9", "src": "/images/gallery-9.jpg", "alt": "Pink sunset over the sea", "caption": "Sunsets" },
+              { "id": "10", "src": "/images/gallery-10.jpg", "alt": "Lone tree in a field", "caption": "Landscapes" },
+              { "id": "11", "src": "/images/gallery-11.jpg", "alt": "Yellow flowers in bloom", "caption": "Nature" },
+              { "id": "12", "src": "/images/gallery-12.jpg", "alt": "Bright living room interior", "caption": "Interiors" }
+            ]
+          }
+        }
+      },
+      "Work": {
+        "variants": {
+          "AriaWork1": {
+            "title": "Selected Work",
+            "allLabel": "All",
+            "filters": ["Portraits", "Landscapes", "Architecture", "Nature"],
+            "viewLabel": "View",
+            "items": [
+              { "id": "1", "src": "/images/portrait-2.jpg", "category": "Portraits" },
+              { "id": "2", "src": "/images/landscape-2.jpg", "category": "Landscapes" },
+              { "id": "3", "src": "/images/arch-3.jpg", "category": "Architecture" },
+              { "id": "4", "src": "/images/nature-1.jpg", "category": "Nature" },
+              { "id": "5", "src": "/images/portrait-6.jpg", "category": "Portraits" },
+              { "id": "6", "src": "/images/landscape-1.jpg", "category": "Landscapes" },
+              { "id": "7", "src": "/images/arch-1.jpg", "category": "Architecture" },
+              { "id": "8", "src": "/images/portrait-7.jpg", "category": "Portraits" },
+              { "id": "9", "src": "/images/nature-3.jpg", "category": "Nature" },
+              { "id": "10", "src": "/images/landscape-4.jpg", "category": "Landscapes" },
+              { "id": "11", "src": "/images/portrait-4.jpg", "category": "Portraits" },
+              { "id": "12", "src": "/images/arch-2.jpg", "category": "Architecture" },
+              { "id": "13", "src": "/images/nature-4.jpg", "category": "Nature" },
+              { "id": "14", "src": "/images/portrait-8.jpg", "category": "Portraits" },
+              { "id": "15", "src": "/images/landscape-3.jpg", "category": "Landscapes" },
+              { "id": "16", "src": "/images/nature-2.jpg", "category": "Nature" }
+            ]
+          }
+        }
+      },
+      "Journeys": {
+        "variants": {
+          "AriaJourneys1": {
+            "title": "Journeys",
+            "items": [
+              { "id": "1", "src": "/images/strip-1.jpg", "title": "Iceland" },
+              { "id": "2", "src": "/images/strip-2.jpg", "title": "Dolomites" },
+              { "id": "3", "src": "/images/strip-3.jpg", "title": "Yosemite" },
+              { "id": "4", "src": "/images/strip-4.jpg", "title": "New York" },
+              { "id": "5", "src": "/images/strip-5.jpg", "title": "Chicago" },
+              { "id": "6", "src": "/images/strip-6.jpg", "title": "Paris" }
+            ]
+          }
+        }
+      },
+      "Banners": {
+        "variants": {
+          "AriaBanner1": { "image": "/images/banner-1.jpg", "line": "Chasing", "accent": "light" },
+          "AriaBanner2": { "image": "/images/banner-2.jpg", "line": "Quiet", "accent": "places" }
+        }
+      },
+      "Testimonial": {
+        "variants": {
+          "AriaTestimonial1": {
+            "titlePrefix": "Kind",
+            "titleHighlight": "words",
+            "autoplayMs": 6000,
+            "testimonials": [
+              { "id": "1", "rating": 5, "quote": "Every photo felt natural and full of emotion. We still look at them every week.", "name": "Sophia Williams", "role": "Portrait Session", "photo": "/images/portrait-7.jpg" },
+              { "id": "2", "rating": 5, "quote": "Calm, fun and so professional. Our wedding gallery is pure magic.", "name": "James & Olivia", "role": "Wedding", "photo": "/images/gallery-3.jpg" },
+              { "id": "3", "rating": 5, "quote": "The brand shoot gave our company a look we are proud of.", "name": "Daniel Carter", "role": "Brand & Editorial", "photo": "/images/portrait-4.jpg" },
+              { "id": "4", "rating": 5, "quote": "The landscape print in our living room stops every guest.", "name": "Isabella Martin", "role": "Fine Art Print", "photo": "/images/gallery-10.jpg" },
+              { "id": "5", "rating": 5, "quote": "I hate cameras — yet these are the best photos of me ever taken.", "name": "Emma Wilson", "role": "Portrait Session", "photo": "/images/portrait-6.jpg" }
+            ]
+          }
+        }
+      },
+      "Tiles": {
+        "variants": {
+          "AriaTiles1": {
+            "handle": "@aria.shoots",
+            "follow": { "label": "Follow ↗", "href": "#" },
+            "images": [
+              { "id": "1", "src": "/images/portrait-5.jpg", "alt": "Instagram post 1" },
+              { "id": "2", "src": "/images/strip-2.jpg", "alt": "Instagram post 2" },
+              { "id": "3", "src": "/images/arch-1.jpg", "alt": "Instagram post 3" },
+              { "id": "4", "src": "/images/portrait-3.jpg", "alt": "Instagram post 4" },
+              { "id": "5", "src": "/images/nature-3.jpg", "alt": "Instagram post 5" },
+              { "id": "6", "src": "/images/strip-6.jpg", "alt": "Instagram post 6" }
+            ]
+          }
+        }
+      },
+      "ContactSection": {
+        "variants": {
+          "AriaContact1": {
+            "titlePrefix": "Let's work",
+            "titleHighlight": "together",
+            "bgImage": "/images/banner-3.jpg",
+            "form": {
+              "namePlaceholder": "Name",
+              "emailPlaceholder": "Email",
+              "messagePlaceholder": "Your idea",
+              "submitLabel": "Send",
+              "successMessage": "Thanks! I'll be in touch."
+            }
+          }
+        }
+      },
+      "Footer": {
+        "variants": {
+          "AriaFooter1": {
+            "tagline": "Stories told through light — portraits, places and moments.",
+            "menuTitle": "Menu",
+            "servicesTitle": "Services",
+            "services": [
+              { "id": "1", "label": "Portraits", "href": "#services" },
+              { "id": "2", "label": "Weddings", "href": "#services" },
+              { "id": "3", "label": "Editorial & Brand", "href": "#services" },
+              { "id": "4", "label": "Fine Art Prints", "href": "#services" }
+            ],
+            "contactTitle": "Get in touch",
+            "location": "Zürich · Worldwide",
+            "socials": [
+              { "id": "1", "label": "Instagram", "href": "#", "icon": "instagram" },
+              { "id": "2", "label": "Behance", "href": "#", "icon": "behance" },
+              { "id": "3", "label": "Pinterest", "href": "#", "icon": "pinterest" },
+              { "id": "4", "label": "YouTube", "href": "#", "icon": "youtube" }
+            ],
+            "newsletter": {
+              "placeholder": "Your email",
+              "successMessage": "Subscribed — thank you!"
+            },
+            "bigName": "Aria",
+            "copyright": "© 2026 Aria Monroe. All rights reserved.",
+            "backToTop": "Back to top"
+          }
+        }
+      }
+    }
+  }
+}

@@ -6,7 +6,7 @@ import { useState } from "react";
 import Lightbox from "@/components/ui/Lightbox";
 import Icon from "@/components/ui/Icon";
 import { SplitText } from "@/components/ui/Motion";
-import { galleryPhotos } from "@/lib/data";
+import { site } from "@/data";
 
 // Bento layout for exactly 12 tiles: fills a 4-column grid (desktop) and a 2-column grid (mobile) with no gaps
 const spans = [
@@ -17,20 +17,22 @@ const spans = [
 
 export default function Gallery() {
   const [open, setOpen] = useState<number | null>(null);
+  const data = site.gallery;
+  const galleryPhotos = data.photos;
 
   return (
     <section id="gallery" className="px-4 py-24 sm:px-8">
       <div className="mb-12 flex flex-wrap items-end justify-between gap-6 px-2">
         <h2 className="font-display text-[clamp(2.25rem,7.5vw,6.5rem)] font-extrabold uppercase leading-[0.9]">
-          <SplitText text="The" /> <span className="text-accent"><SplitText text="Gallery" delay={0.15} /></span>
+          <SplitText text={data.titlePrefix} /> <span className="text-accent"><SplitText text={data.titleHighlight} delay={0.15} /></span>
         </h2>
-        <p className="text-xs uppercase tracking-[0.3em] text-ink/50">{galleryPhotos.length} frames · tap to view</p>
+        <p className="text-xs uppercase tracking-[0.3em] text-ink/50">{galleryPhotos.length} {data.hint}</p>
       </div>
 
       <div className="grid auto-rows-[160px] grid-cols-2 gap-3 sm:auto-rows-[200px] md:grid-cols-4 lg:auto-rows-[230px]">
         {galleryPhotos.map((p, i) => (
           <motion.button
-            key={p.src}
+            key={p.id}
             onClick={() => setOpen(i)}
             aria-label={`Open ${p.alt}`}
             initial={{ opacity: 0, scale: 0.9, y: 40 }}

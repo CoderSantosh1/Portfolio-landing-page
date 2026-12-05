@@ -13,6 +13,7 @@ import Work from "@/components/sections/Work";
 import Journeys from "@/components/sections/Journeys";
 import Testimonials from "@/components/sections/Testimonials";
 import Contact from "@/components/sections/Contact";
+import { site } from "@/data";
 
 export default function Home() {
   return (
@@ -27,7 +28,7 @@ export default function Home() {
         <Gallery />
         <Work />
         <Journeys />
-        <Banner src="/images/banner-2.jpg" line="Quiet" accent="places" />
+        <Banner data={site.banners.quietPlaces} />
         <Testimonials />    
         <Contact />
       </main>

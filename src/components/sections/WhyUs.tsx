@@ -5,9 +5,10 @@ import { motion, useScroll, useTransform } from "framer-motion";
 import { useRef } from "react";
 import Icon from "@/components/ui/Icon";
 import { Counter, SplitText, Stagger, staggerItem } from "@/components/ui/Motion";
-import { whyUs } from "@/lib/data";
+import { site } from "@/data";
 
 export default function WhyUs() {
+  const data = site.whyUs;
   const ref = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const imgY = useTransform(scrollYProgress, [0, 1], [-50, 50]);
@@ -19,7 +20,7 @@ export default function WhyUs() {
         <div className="relative h-[420px] sm:h-[520px] lg:h-[620px]">
           <div className="absolute inset-0 overflow-hidden rounded-3xl">
             <motion.div style={{ y: imgY }} className="absolute -inset-y-14 inset-x-0">
-              <Image src="/images/why-1.jpg" alt="Photographer at work" fill sizes="(min-width:1024px) 40vw, 100vw" className="object-cover" />
+              <Image src={data.image.src} alt={data.image.alt} fill sizes="(min-width:1024px) 40vw, 100vw" className="object-cover" />
             </motion.div>
           </div>
           <motion.div
@@ -30,10 +31,10 @@ export default function WhyUs() {
             className="absolute -bottom-6 left-4 rounded-2xl bg-white p-5 shadow-2xl sm:left-8"
           >
             <p className="font-display text-4xl font-extrabold">
-              5.0 <span className="text-accent">★</span>
+              {data.rating.score} <span className="text-accent">★</span>
             </p>
             <p className="mt-1 text-xs uppercase tracking-[0.2em] text-ink/50">
-              <Counter to={120} suffix="+" /> happy clients
+              <Counter to={data.rating.clients} suffix={data.rating.suffix} /> {data.rating.label}
             </p>
           </motion.div>
         </div>
@@ -41,12 +42,12 @@ export default function WhyUs() {
         {/* reasons */}
         <div>
           <h2 className="font-display text-[clamp(2.25rem,7vw,6rem)] font-extrabold uppercase leading-[0.9]">
-            <SplitText text="Why" /> <span className="text-accent"><SplitText text="choose me" delay={0.15} /></span>
+            <SplitText text={data.titlePrefix} /> <span className="text-accent"><SplitText text={data.titleHighlight} delay={0.15} /></span>
           </h2>
           <Stagger className="mt-10 grid gap-4 sm:grid-cols-2">
-            {whyUs.map((w, i) => (
+            {data.reasons.map((w, i) => (
               <motion.div
-                key={w.title}
+                key={w.id}
                 variants={staggerItem}
                 whileHover={{ y: -6 }}
                 className="group flex items-start gap-4 rounded-2xl border border-ink/10 bg-white p-5 transition-shadow hover:shadow-xl"

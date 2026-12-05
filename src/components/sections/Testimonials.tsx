@@ -5,9 +5,11 @@ import { AnimatePresence, motion, type PanInfo } from "framer-motion";
 import { useCallback, useEffect, useState } from "react";
 import Icon from "@/components/ui/Icon";
 import { SplitText } from "@/components/ui/Motion";
-import { testimonials } from "@/lib/data";
+import { site } from "@/data";
 
-const AUTOPLAY_MS = 6000;
+const data = site.testimonial;
+const testimonials = data.testimonials;
+const AUTOPLAY_MS = data.autoplayMs;
 
 /* ---------------- Testimonials: auto-playing slider ---------------- */
 export default function Testimonials() {
@@ -41,7 +43,7 @@ export default function Testimonials() {
     <section id="testimonials" className="px-6 py-14 sm:px-10" onMouseEnter={() => setPaused(true)} onMouseLeave={() => setPaused(false)}>
       <div className="mb-12 flex flex-wrap items-end justify-between gap-6">
         <h2 className="font-display text-[68px] font-bold uppercase leading-[0.9]">
-          <SplitText text="Kind" /> <span className="text-accent"><SplitText text="words" delay={0.15} /></span>
+          <SplitText text={data.titlePrefix} /> <span className="text-accent"><SplitText text={data.titleHighlight} delay={0.15} /></span>
         </h2>
         
       </div>
@@ -68,7 +70,6 @@ export default function Testimonials() {
               <Image src={t.photo} alt={t.name} fill sizes="(min-width:1024px) 40vw, 100vw" className="pointer-events-none object-cover" draggable={false} />
             </motion.div>
           </AnimatePresence>
-          <div className="absolute top-5 left-5 grid h-14 w-14 place-items-center rounded-full bg-accent font-display text-4xl leading-none text-white shadow-lg">“</div>
         </motion.div>
 
         {/* quote */}
@@ -82,7 +83,7 @@ export default function Testimonials() {
                 exit={{ opacity: 0, y: -20 }}
                 transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
               >
-                <p className="text-accent" aria-label="5 out of 5 stars">★★★★★</p>
+                <p className="text-accent" aria-label={`${t.rating} out of 5 stars`}>{"★".repeat(t.rating)}</p>
                 <blockquote className="mt-4 font-display text-[clamp(1.4rem,3.2vw,2.6rem)] font-bold leading-tight">
                   “{t.quote}”
                 </blockquote>
@@ -99,7 +100,7 @@ export default function Testimonials() {
             <div className="flex items-center gap-2">
               {testimonials.map((c, i) => (
                 <button
-                  key={c.name}
+                  key={c.id}
                   aria-label={`Show review from ${c.name}`}
                   onClick={() => goTo(i)}
                   className={`relative h-11 w-11 overflow-hidden rounded-full transition sm:h-12 sm:w-12 ${i === index ? "ring-2 ring-accent ring-offset-2 ring-offset-paper" : "opacity-50 grayscale hover:opacity-100 hover:grayscale-0"}`}

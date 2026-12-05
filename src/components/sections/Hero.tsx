@@ -3,7 +3,10 @@
 import Image from "next/image";
 import { AnimatePresence, motion, useScroll, useTransform } from "framer-motion";
 import { useEffect, useRef, useState } from "react";
-import { heroSlides, profile } from "@/lib/data";
+import { site } from "@/data";
+
+const data = site.hero;
+const heroSlides = data.slides;
 
 export default function Hero() {
   const [index, setIndex] = useState(0);
@@ -14,7 +17,7 @@ export default function Hero() {
   const fade = useTransform(scrollYProgress, [0, 0.6], [1, 0]);
 
   useEffect(() => {
-    const t = setInterval(() => setIndex((i) => (i + 1) % heroSlides.length), 5000);
+    const t = setInterval(() => setIndex((i) => (i + 1) % heroSlides.length), data.intervalMs);
     return () => clearInterval(t);
   }, []);
 
@@ -23,14 +26,14 @@ export default function Hero() {
       <motion.div style={{ scale }} className="absolute inset-0">
         <AnimatePresence initial={false}>
           <motion.div
-            key={heroSlides[index]}
+            key={heroSlides[index].id}
             className="absolute inset-0"
             initial={{ opacity: 0, scale: 1.12 }}
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 1.6, ease: [0.22, 1, 0.36, 1] }}
           >
-            <Image src={heroSlides[index]} alt="" fill preload={index === 0} sizes="100vw" className="object-cover" />
+            <Image src={heroSlides[index].src} alt={heroSlides[index].alt} fill preload={index === 0} sizes="100vw" className="object-cover" />
           </motion.div>
         </AnimatePresence>
       </motion.div>
@@ -43,10 +46,10 @@ export default function Hero() {
           transition={{ delay: 0.8, duration: 0.8 }}
           className="mb-4 text-xs uppercase tracking-[0.5em] text-white/80"
         >
-          {profile.role} · {profile.city}
+          {data.eyebrow}
         </motion.p>
         <h1 className="font-display text-[13vw] leading-[0.85] font-extrabold tracking-tighter text-white uppercase md:text-[11vw]">
-          {profile.name.split(" ").map((w, i) => (
+          {data.titleLines.map((w, i) => (
             <span key={w} className="block overflow-hidden">
               <motion.span
                 className="block"
@@ -63,8 +66,8 @@ export default function Hero() {
 
       
       <motion.a
-        href="#about"
-        aria-label="Scroll down"
+        href={data.scroll.href}
+        aria-label={data.scroll.label}
         className="absolute right-6 bottom-6 z-10 grid h-14 w-14 place-items-center rounded-full border border-white/40 text-white sm:right-10"
         animate={{ y: [0, 8, 0] }}
         transition={{ repeat: Infinity, duration: 2 }}

@@ -5,21 +5,23 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useState } from "react";
 import Lightbox from "@/components/ui/Lightbox";
 import { SplitText } from "@/components/ui/Motion";
-import { gallery } from "@/lib/data";
+import { site } from "@/data";
 
 /* ---------------- Work: masonry + filter + lightbox ---------------- */
-const filters = ["All", "Portraits", "Landscapes", "Architecture", "Nature"];
+const data = site.work;
+const gallery = data.items;
+const filters = [data.allLabel, ...data.filters];
 
 export default function Work() {
-  const [filter, setFilter] = useState("All");
+  const [filter, setFilter] = useState(data.allLabel);
   const [open, setOpen] = useState<number | null>(null);
-  const items = filter === "All" ? gallery : gallery.filter((g) => g.category === filter);
+  const items = filter === data.allLabel ? gallery : gallery.filter((g) => g.category === filter);
 
   return (
     <section id="work" className="px-4 py-24 sm:px-8">
       <div className="mb-12 flex flex-wrap items-end justify-between gap-6 px-2">
         <h2 className="font-display text-[clamp(2.25rem,7.5vw,6.5rem)] font-extrabold uppercase">
-          <SplitText text="Selected Work" />
+          <SplitText text={data.title} />
         </h2>
         <div className="flex flex-wrap gap-2">
           {filters.map((f) => (
@@ -39,7 +41,7 @@ export default function Work() {
         <AnimatePresence mode="popLayout">
           {items.map((g, i) => (
             <motion.button
-              key={g.src}
+              key={g.id}
               initial={{ opacity: 0, y: 60 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
@@ -57,7 +59,7 @@ export default function Work() {
                 className={`w-full object-cover transition duration-700 group-hover:scale-110 ${i % 3 === 0 ? "aspect-[3/4]" : i % 3 === 1 ? "aspect-[4/3]" : "aspect-square"}`}
               />
               <span className="absolute inset-0 flex items-center justify-center bg-ink/50 opacity-0 transition duration-500 group-hover:opacity-100">
-                <span className="scale-50 rounded-full bg-white px-5 py-2 text-xs uppercase tracking-[0.2em] text-ink transition duration-500 group-hover:scale-100">View</span>
+                <span className="scale-50 rounded-full bg-white px-5 py-2 text-xs uppercase tracking-[0.2em] text-ink transition duration-500 group-hover:scale-100">{data.viewLabel}</span>
               </span>
             </motion.button>
           ))}

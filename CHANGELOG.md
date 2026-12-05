@@ -2,6 +2,20 @@
 
 All notable changes to this portfolio landing page.
 
+## [0.6.0] — 2026-12-05
+
+### Changed
+- **All site content now lives in one JSON file: `src/data/aria.json`.** It uses the same layout as the reference repo (`AriaPhotography → sections → <Section> → variants → <Variant1>`), but with this site's own content.
+- It covers every section (Brand, Header, Hero, Marquee, About, Why Us, Services, Gallery, Work, Journeys, Banners, Testimonials, Tiles, Contact, Footer), including headings, button labels, form placeholders, alt text and the page title, which used to be written directly in the components.
+- **`src/data/index.ts`** loads the JSON and exports `site` (for example `site.hero` or `site.testimonial`). It is typed as `SiteData`, so `tsc` fails if a field is missing or misspelled.
+- **`src/types/site.ts`** has the TypeScript types for every section (`HeroData`, `GalleryData`, `TestimonialData`, …).
+- All components read from `site` (imported from `@/data`). `Banner` now takes a single `data` prop.
+- The testimonial star count now comes from each review's `rating`.
+- The Contact phone number is now a clickable `tel:` link.
+
+### Removed
+- `src/lib/data.ts`; its content moved to the JSON.
+
 ## [0.5.0] — 2026-12-05
 
 ### Added

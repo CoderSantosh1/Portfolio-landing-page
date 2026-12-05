@@ -1,8 +1,9 @@
-import { categories } from "@/lib/data";
+import { site } from "@/data";
 
 /* ---------------- Marquee of categories ---------------- */
 export default function Marquee() {
-  const row = [...categories, ...categories];
+  const { items } = site.marquee;
+  const row = [...items, ...items];
   return (
     <div className="overflow-hidden border-y border-ink/10 py-6">
       <div className="flex w-max animate-marquee gap-10">

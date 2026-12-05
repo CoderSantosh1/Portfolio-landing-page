@@ -6,7 +6,10 @@ import { useRef } from "react";
 import { SplitText } from "@/components/ui/Motion";
 
 /* ---------------- Full-width parallax banner ---------------- */
-export default function Banner({ src, line, accent }: { src: string; line: string; accent: string }) {
+import type { BannerData } from "@/data";
+
+export default function Banner({ data }: { data: BannerData }) {
+  const { image: src, line, accent } = data;
   const ref = useRef<HTMLElement>(null);
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start end", "end start"] });
   const y = useTransform(scrollYProgress, [0, 1], ["-15%", "15%"]);
