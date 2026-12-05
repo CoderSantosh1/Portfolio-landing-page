@@ -10,7 +10,6 @@ import Services from "@/components/sections/Services";
 import Work from "@/components/sections/Work";
 import Testimonials from "@/components/sections/Testimonials";
 import Contact from "@/components/sections/Contact";
-import { site } from "@/data";
 
 export default function Home() {
   return (
